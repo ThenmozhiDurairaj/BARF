@@ -1,0 +1,24 @@
+# Model weights - hosted on Hugging Face instead
+models/*.pth
+
+# Captured images saved at runtime
+captured_images/
+*.jpg
+*.jpeg
+*.png
+
+# Python junk files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

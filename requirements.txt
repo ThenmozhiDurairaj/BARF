@@ -1,0 +1,18 @@
+# Core
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+scipy>=1.11.0
+
+# PyTorch (CPU version for Raspberry Pi)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Google Cloud Vision
+google-cloud-vision>=3.4.0
+
+# Speech
+SpeechRecognition>=3.10.0
+
+# Raspberry Pi Camera (install separately on Pi OS)
+# picamera2>=0.3.12
